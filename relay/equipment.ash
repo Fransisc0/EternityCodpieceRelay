@@ -59,9 +59,9 @@ string gem_catalog_json()
 void main()
 {
 	string page = visit_url();
-	string assets = "<link rel=\"stylesheet\" href=\"/relay/eternity_codpiece_gems.css\">";
+	string assets = "<link rel=\"stylesheet\" href=\"eternity_codpiece_gems.css\">";
 	assets += "<script>window.ECG_GEM_CATALOG=" + gem_catalog_json() + ";</script>";
-	assets += "<script src=\"/relay/eternity_codpiece_gems.js\"></script>";
+	assets += "<script src=\"eternity_codpiece_gems.js\"></script>";
 
 	if (page.contains_text("</body>")) page = page.replace_string("</body>", assets + "</body>");
 	else page += assets;
