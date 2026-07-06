@@ -21,7 +21,7 @@ Empty gem slots render as `empty` in gray.
 In KoLmafia's graphical CLI, run:
 
 ```text
-git checkout https://github.com/francsw/EternityCodpieceRelay.git
+git checkout https://github.com/Fransisc0/EternityCodpieceRelay.git
 ```
 
 Then open the relay browser and visit the Equipment page as usual.
